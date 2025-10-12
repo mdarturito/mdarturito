@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">
-  <samp>PLAYER ONE: Made Jiyestha Arturito</samp>
+  <samp>Made Jiyestha Arturito</samp>
 </h1>
 
 <p align="center">
@@ -12,11 +12,11 @@
 </p>
 
 <p align="center">
-  Selamat datang di markas developer saya! [cite_start]Saya adalah seorang Sarjana Teknologi Informasi dari <strong>Universitas Udayana</strong> [cite: 3, 6] yang sangat tertarik pada bagaimana data dan machine learning dapat menciptakan pengalaman yang cerdas dan personal. Kecintaan saya pada game tidak hanya sebagai hiburan, tetapi juga menjadi inspirasi terbesar saya untuk terjun ke dunia kode.
+  Lulusan Sarjana Teknologi Informasi dari <strong>Universitas Udayana</strong> yang sangat tertarik pada bagaimana data dan machine learning dapat menciptakan berbagai aplikasi yang. Kecintaan terhadap game tidak hanya sebagai hiburan, tetapi juga menjadi inspirasi terbesar untuk terjun ke dunia kode.
 </p>
 
 <p align="center">
-  [cite_start]🚀 Proyek utama saya adalah skripsi tentang <strong>Sistem Rekomendasi Game Berbasis Web</strong>, di mana saya mengimplementasikan metode <em>Content-Based Filtering</em> dengan model embedding <code>all-MPNet-base-v2</code> yang di-<em>fine-tuning</em> menggunakan <em>Knowledge Distillation</em>. [cite: 1, 36]
+  Proyek utama adalah skripsi tentang <strong>Sistem Rekomendasi Game Berbasis Web</strong>, di mana program mengimplementasikan metode <em>Content-Based Filtering</em> dengan model embedding <code>all-MPNet-base-v2</code> yang di-<em>fine-tuning</em> menggunakan <em>Knowledge Distillation</em>.
 </p>
 
 <h2 align="center">
