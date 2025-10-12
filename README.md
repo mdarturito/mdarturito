@@ -37,7 +37,7 @@
 * **Languages:** Python, SQL, JavaScript
 * **Machine Learning:** Sentence-Transformers, Scikit-Learn, Pandas, NumPy
 * **Web Development:** Flask, HTML, CSS
-* [cite_start]**Databases:** LanceDB (Vector DB)[cite: 38], PostgreSQL
+* **Databases:** LanceDB (Vector DB), PostgreSQL
 * **Tools:** Git, GitHub, Docker, VS Code, Jupyter Notebook
 
 <h2 align="center">
